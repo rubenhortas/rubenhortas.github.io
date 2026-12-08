@@ -3,7 +3,7 @@ title: Awesome HTB widget
 date: 2022-05-01 00:00:01 +0000
 categories: [personal, portfolio]
 tags: [personal, portfolio, awesomewm, widget, hack the box, development]
-img_path: /assets/img/posts/
+media_subpath: /assets/img/posts/
 ---
 
 I did a simple widget to show the IPs of your VPN interface and your target machine (if is set) while you are playing in  [hack the box (hackthebox.com)](https://app.hackthebox.com/)

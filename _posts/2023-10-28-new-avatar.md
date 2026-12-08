@@ -3,7 +3,7 @@ title: New avatar
 date: 2023-10-28 00:00:01 +0000
 categories: [personal, misc]
 tags: [personal, avatar]
-img_path: /assets/img/posts/
+media_subpath: /assets/img/posts/
 ---
 
 I have a new avatar!

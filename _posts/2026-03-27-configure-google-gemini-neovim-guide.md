@@ -2,7 +2,7 @@
 title: How to Configure Google Gemini in Neovim
 date: 2026-03-21 00:00:01 +0000
 categories: [neovim, gemini, neovim.gemini, google]
-img_path: /assets/img/posts/
+media_subpath: /assets/img/posts/
 ---
 
 Configure your [Neovim](https://neovim.io/) environment to leverage the power of Google's Gemini models. 

@@ -3,7 +3,7 @@ title: Configuring Neovim as Standard C IDE
 date: 2026-02-01 00:00:01 +0000
 categories: [neovim, c standard]
 tags: [programming, ide, c standard, neovim, nvim]
-img_path: /assets/img/posts/
+media_subpath: /assets/img/posts/
 ---
 
 Learn how to transform [Neovim](https://neovim.io) into a powerful Standard C IDE using `clangd`, `LSP`, and `nvim-cmp` for a productive development workflow.

@@ -3,7 +3,7 @@ title: Hack the box - Headless pwned!
 date: 2024-03-28 00:00:01 +0000
 categories: [hack the box, machine]
 tags: [hack the box, headless, werkzeug, xss, cookie hijacking, path hijacking]
-img_path: /assets/img/posts/
+media_subpath: /assets/img/posts/
 ---
 
 ![Headless info](htb-headless-info.png)

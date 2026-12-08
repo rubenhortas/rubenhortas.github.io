@@ -3,7 +3,7 @@ title: Hack The Box - Micro Storage pwned!
 date: 2023-12-25 00:00:01 +0000
 categories: [hack the box, challenge]
 tags: [hack the box, challenge, micro storage]
-img_path: /assets/img/posts/
+media_subpath: /assets/img/posts/
 ---
 
 ## Description

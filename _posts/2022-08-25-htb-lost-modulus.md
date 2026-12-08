@@ -2,8 +2,8 @@
 title: Hack the box Lost Modulus pwned!
 date: 2022-08-25 00:00:01 +0000
 categories: [hack the box, challenge]
-tags: [hack the box, challenge, crypto, htb, Lost Modulus, RSA]
-img_path: /assets/img/posts/
+tags: [hack the box, challenge, crypto, htb, lost modulus, rsa]
+media_subpath: /assets/img/posts/
 ---
 
 ## Challenge description

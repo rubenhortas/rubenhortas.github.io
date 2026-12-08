@@ -3,7 +3,7 @@ title: Hack The Box Academy - Completed Introduction to Networking
 date: 2023-09-10 00:00:01 +0000
 categories: [hack the box, academy]
 tags: [hack the box, academy, introduction, networking]
-img_path: /assets/img/posts/
+media_subpath: /assets/img/posts/
 ---
 
 ![Completed Introduction to Networking](htba-completed-introduction-to-networking.png){: width="700" height="600" .shadow}

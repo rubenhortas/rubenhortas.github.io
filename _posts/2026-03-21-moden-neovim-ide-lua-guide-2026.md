@@ -3,7 +3,7 @@ title: How to build a modern Neovim IDE in 2026 A modular Lua guide
 date: 2026-03-21 00:00:01 +0000
 categories: [neovim, ide]
 tags: [neovim, ide, python, rust, standard c, lua, init.lua, lazy.nvim, mason, treesitter, diagnostic ui, modular, telescope]
-img_path: /assets/img/posts/
+media_subpath: /assets/img/posts/
 ---
 
 Learn how to transform [Neovim](https://neovim.io/) into a modern, fast and modular IDE for Python, Rust, and Standard C using init.lua, lazy.nvim, mason.nvim and a few plugins.

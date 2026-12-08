@@ -3,7 +3,7 @@ title: Hack The Box - RSAisEasy pwned!
 date: 2022-09-16 00:00:01 +0000
 categories: [hack the box, challenge]
 tags: [hack the box, challenge]
-img_path: /assets/img/posts/
+media_subpath: /assets/img/posts/
 ---
 
 ![Challenge results](owned-rsaiseasy.png){: width="700" height="600" .shadow}

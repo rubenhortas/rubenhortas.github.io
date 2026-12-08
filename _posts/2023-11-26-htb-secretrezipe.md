@@ -2,8 +2,8 @@
 title: Hack the box SecretRezipe
 date: 2023-11-26 00:00:01 +0000
 categories: [hack the box, challenge]
-tags: [hack the box, challenge, misc, htb, SecretRezipe, RSA]
-img_path: /assets/img/posts
+tags: [hack the box, challenge, misc, htb, secretrezipe, rsa]
+media_subpath: /assets/img/posts
 ---
 
 # Challenge description

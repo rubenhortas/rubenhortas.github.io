@@ -3,7 +3,7 @@ title: SSH without password, using RSA keys
 date: 2013-09-15 00:00:01 +0000
 categories: [hardening, ssh]
 tags: [hardening, ssh, security, rsa, networking]
-img_path: /assets/img/posts/
+media_subpath: /assets/img/posts/
 ---
 Suppose we have two computers: **computer1 with ip 10.0.0.1** and **computer2 with ip 10.0.0.2**.
 We connect very frequently from **computer1** to **computer2** using SSH.

@@ -3,7 +3,7 @@ title: fail2bangeolocation
 date: 2022-07-16 00:00:01 +0000
 categories: [personal, portfolio]
 tags: [personal, portfolio, development, fail2bangeolocation, fail2ban, geolocation]
-img_path: /assets/img/posts/
+media_subpath: /assets/img/posts/
 ---
 
 I have an old raspberry pi running some services 24/7 and with (very protected) remote access enabled.

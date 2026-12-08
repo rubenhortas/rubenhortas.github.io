@@ -3,7 +3,7 @@ title: Find files containing specific text on GNU/Linux
 date: 2022-06-24 00:00:01 +0000
 categories: [gnu/linux, grep]
 tags: [gnu/linux, grep]
-img_path: /assets/img/posts/
+media_subpath: /assets/img/posts/
 ---
 
 Sometimes we need to find all files containing a specific text withing the files, not in the file name.

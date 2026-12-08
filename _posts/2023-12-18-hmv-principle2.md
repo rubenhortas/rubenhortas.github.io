@@ -3,7 +3,7 @@ title: Hack My VM - Principle 2
 date: 2023-12-18 00:00:01 +0000
 categories: [hackmyvm, vm]
 tags: [hackmyvm, walkthrough, hmv, principle, rpc, nfs, user impersonation, steganography, path traversal, lfi, log poisoning, reverse proxy, chisel, hydra, binary hijack]
-img_path: /assets/img/posts/
+media_subpath: /assets/img/posts/
 ---
 
 ![Principle 2](hmv-principle2-logo.png)

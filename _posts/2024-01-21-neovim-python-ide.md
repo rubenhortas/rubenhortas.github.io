@@ -3,7 +3,7 @@ title: Turn Neovim into a modern Python IDE with Ruff and Pyright
 date: 2024-01-21 00:00:01 +0000
 categories: [neovim, python]
 tags: [programming, ide, python, neovim, nvim, ruff]
-img_path: /assets/img/posts/
+media_subpath: /assets/img/posts/
 ---
 
 Learn how to transform [Neovim](https://neovim.io) into a powerful Python IDE using Ruff for fast linting and Pyright for type checking.

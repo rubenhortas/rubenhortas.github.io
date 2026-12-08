@@ -3,7 +3,7 @@ title: Hack The Box - Nuclear Sale pwned!
 date: 2022-09-09 00:00:01 +0000
 categories: [hack the box, challenge]
 tags: [hack the box, challenge]
-img_path: /assets/img/posts/
+media_subpath: /assets/img/posts/
 ---
 
 ![Challenge results](owned-nuclear-sale.png){: width="700" height="600" .shadow}
