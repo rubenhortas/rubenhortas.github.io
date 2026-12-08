@@ -655,5 +655,5 @@ root@principle:/opt# cat /root/flag.txt
 
 *Enjoy! ;)*
 
-[1]: https://[Kaian][1]perez.github.io
+[1]: https://kaianperez.github.io
 [2]: https://hackmyvm.eu/machines/machine.php?vm=Principle
