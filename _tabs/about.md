@@ -23,7 +23,7 @@ You can know more about me visiting my profiles on social networks:
 
 [<img src="https://img.shields.io/badge/Language-Python-informational?&logo=python&logoColor=white&color=%233776AB" alt="python">](https://en.wikipedia.org/wiki/Python_(programming_language))
 [<img src="https://img.shields.io/badge/Language-VB.NET-informational?&logo=.net&logoColor=white&color=%23512BD4" alt="vb.net">](https://en.wikipedia.org/wiki/Visual_Basic_.NET)
-[<img src="https://img.shields.io/badge/Language-C%23-informational?&logo=.net&logoColor=white&color=%23512BD4" alt"c sharp">](https://en.wikipedia.org/wiki/C_Sharp_(programming_language))
+[<img src="https://img.shields.io/badge/Language-C%23-informational?&logo=.net&logoColor=white&color=%23512BD4" alt="c sharp">](https://en.wikipedia.org/wiki/C_Sharp_(programming_language))
 [<img src="https://img.shields.io/badge/Language-SQL-informational?&logo=ibm&logoColor=white&color=%23052FAD" alt="sql">](https://en.wikipedia.org/wiki/SQL)
 [<img src="https://img.shields.io/badge/Language-GNU/Bash-informational?&logo=gnubash&logoColor=white&color=%234EAA25" alt="bash">](https://en.wikipedia.org/wiki/Bash_(Unix_shell))
 [<img src="https://img.shields.io/badge/Language-Java-informational?&logo=java&logoColor=white&color=%23007396" alt="java">](https://en.wikipedia.org/wiki/Java_(programming_language))
